@@ -1,5 +1,5 @@
 // Universal Vercel serverless proxy — password-protected + rate-limited
-// © 2025 4THDMC | EVOLVE LLC. All Rights Reserved.
+// © 2026 4THDMC | EVOLVE LLC. All Rights Reserved.
 //
 // SETUP PER TOOL (in Vercel project → Settings → Environment Variables):
 //   ANTHROPIC_API_KEY   = your rotated Anthropic API key
